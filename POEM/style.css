@@ -1,0 +1,143 @@
+body {
+	margin: 0;
+	background-color: #e4d9c8;
+	font-family: "David", "Times New Roman", serif;
+	font-size: 34px;
+}
+
+
+.sun {
+	width: 480px;
+	height: 320px;
+	background: url('sprite-sheet.png') 0 0;
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	margin-top: -160px;
+	margin-left: -240px;
+	transform: scale(3.2);
+	animation: light 18s steps(36) infinite;
+}
+
+@keyframes light {
+	from { background-position: 0; }
+	to { background-position: -17280px; }
+}
+
+
+.dawn {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(228, 217, 200, 1);
+	animation: morning 5s;
+	animation-fill-mode: forwards;
+}
+
+@keyframes morning {
+	from { background-color: rgba(228, 217, 200, 1); }
+	to { background-color: rgba(228, 217, 200, 0.15); }
+}
+
+
+.poem {
+	position: relative;
+	width: 640px;
+	margin: auto;
+	padding-top: 290px;
+	text-align: right;
+}
+
+p {
+	margin: 0 0 14px 0;
+}
+
+
+.s {
+	display: inline-block;
+	color: rgba(46, 36, 29, 0);
+	transform: translate(0px, 14px);
+	animation: rise 2.5s;
+	animation-fill-mode: forwards;
+}
+
+.s1 { animation-delay: 3s; }
+.s2 { animation-delay: 3.5s; }
+.s3 { animation-delay: 4s; }
+.s4 { animation-delay: 4.5s; }
+.s5 { animation-delay: 7.5s; }
+.s6 { animation-delay: 8s; }
+.s7 { animation-delay: 8.5s; }
+.s8 { animation-delay: 9s; }
+.s9 { animation-delay: 9.5s; }
+.s10 { animation-delay: 10s; }
+
+@keyframes rise {
+	to {
+		color: rgba(46, 36, 29, 1);
+		transform: translate(0px, 0px);
+	}
+}
+
+
+.w {
+	display: inline-block;
+	color: rgba(46, 36, 29, 0);
+	animation: gather 2s;
+	animation-fill-mode: forwards;
+}
+
+.w1 { transform: translate(40px, -140px) rotate(-20deg); animation-delay: 13s; }
+.w2 { transform: translate(-60px, -180px) rotate(15deg); animation-delay: 13.5s; }
+.w3 { transform: translate(20px, -120px) rotate(-30deg); animation-delay: 14s; }
+.w4 { transform: translate(-30px, -200px) rotate(25deg); animation-delay: 14.5s; }
+.w5 { transform: translate(-80px, -160px) rotate(-10deg); animation-delay: 15s; }
+
+@keyframes gather {
+	to {
+		color: rgba(46, 36, 29, 1);
+		transform: translate(0px, 0px) rotate(0deg);
+	}
+}
+
+
+.d {
+	display: inline-block;
+	color: rgba(46, 36, 29, 0);
+	transform: scale(0.6);
+	animation: appear 1.5s;
+	animation-fill-mode: forwards;
+}
+
+.d1 { animation-delay: 17s; }
+.d2 { animation-delay: 17.5s; }
+.d3 { animation-delay: 18.2s; }
+.d4 { animation-delay: 18.6s; }
+.d5 { animation-delay: 19.5s; }
+.d6 { animation-delay: 19.8s; }
+.d7 { animation-delay: 20.1s; }
+
+@keyframes appear {
+	to {
+		color: rgba(46, 36, 29, 1);
+		transform: scale(1);
+	}
+}
+
+
+.joy {
+	display: inline-block;
+	animation: hop 1.2s;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+}
+
+.j1 { animation-delay: 20s; }
+.j2 { animation-delay: 20.6s; }
+
+@keyframes hop {
+	from { transform: translate(0px, 0px); }
+	to { transform: translate(0px, -6px); }
+}
