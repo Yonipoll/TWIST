@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>תיק השמאית — סדקית העתיקות</title>
+  <meta name="description" content="שמאי/ת עתיקות בין מדפי סדקית שנסגרת: עשרה פריטים, מקום לשלושה בתיק, ועין חדה להבדיל בין מקורי לחיקוי.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Assistant:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="surface-wood">
+    <div class="container">
+
+      <!-- חלק עליון: שם התיק ומשפט הפתיחה -->
+      <header class="page-header">
+        <p class="kicker">סדקית העתיקות · רחוב הנביאים</p>
+        <h1>תיק השמאית</h1>
+        <div class="ornament" aria-hidden="true">
+          <span class="ornament-line"></span>
+          <span class="ornament-diamond"></span>
+          <span class="ornament-line"></span>
+        </div>
+        <p class="intro">
+          האבק עוד לא שקע על המדפים, ובעל הסדקית כבר מכבה את האורות. עשרה פריטים,
+          מקום לשלושה בלבד, ועין חדה: מה כאן אמיתי, ומה רק מתחפש?
+        </p>
+      </header>
+
+      <div class="layout">
+        <!-- אזור החפצים הזמינים: מדפי הסדקית -->
+        <section class="shelves" aria-labelledby="shelves-title">
+          <div class="shelves-head">
+            <h2 id="shelves-title">מדפי הסדקית</h2>
+            <span class="shelves-note">פריטים שממתינים לעין חדה</span>
+          </div>
+          <div id="shelf-grid" class="shelf-grid"></div>
+        </section>
+
+        <!-- אזור התיק: פאנל עור עם המונה, ההודעה וכפתור השמאות -->
+        <div class="bag-wrap">
+          <aside class="bag surface-leather" aria-labelledby="bag-title">
+            <span class="stitched" aria-hidden="true"></span>
+
+            <div class="bag-head">
+              <h2 id="bag-title">תיק השמאית</h2>
+              <p class="counter">בתיק: <span id="bag-count" class="counter-num">0</span> / <span id="bag-capacity">3</span> פריטים</p>
+              <p id="bag-message" class="message" aria-live="polite"></p>
+            </div>
+
+            <div id="bag-list" class="bag-list"></div>
+
+            <div class="bag-actions">
+              <button type="button" id="appraise-btn" class="appraise-btn" disabled>שמאות!</button>
+              <button type="button" id="reset-btn" class="reset-btn" hidden>סיבוב חדש</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
